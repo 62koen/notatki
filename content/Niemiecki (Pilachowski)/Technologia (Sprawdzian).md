@@ -1,6 +1,6 @@
 # 🔔 Omówienie zagadnień
 ## 1️⃣ Słuchanie (3 teksty o urządzeniach)
-- Rozumienie ze słuchu opisów gadżetów: **do czego służą, jak działają**.
+- Rozumienie ze słuchu opisów gadżetów: **do czego służą, jak działają**
 - Funkcje, które się pojawiają:
   - zastępuje budzik,
   - łatwo się ładuje,
