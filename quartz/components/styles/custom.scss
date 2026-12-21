@@ -1,3 +1,5 @@
-.markdown-preview-view:not(.qt-0):not(.qt-0) {
+@layer obsidian {
+  .markdown-preview-view:not(.qt-0):not(.qt-0) {
     margin-left: 0;
+  }
 }
