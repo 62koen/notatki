@@ -3,7 +3,7 @@ name: Mirror to Codeberg
 on:
   push:
     branches:
-      - 'v4'
+      - 'v5'
 
 jobs:
   mirror:
